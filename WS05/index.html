@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Design</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="responsive-container">
+      <div class="column">Ensimmäinen sarakkeen sisältö</div>
+      <div class="column">Toisen sarakkeen sisältö</div>
+    </div>
+
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav-list">
+        ☰ Menu
+    </button>
+
+    <nav>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="#">Koti</a></li>
+        <li><a href="#">Tietoa</a></li>
+        <li><a href="#">Yhteystiedot</a></li>
+        <li><a href="#">Nettisivun-historia</a></li>
+      </ul>
+    </nav>
+
+    <img src="./images/shogun-forest-6790124_1920.jpg" alt="Kuva metsästä" class="responsive image" width="450">
+
+  <div class="media-query-box">Muuta ikkunan kokoa nähdäksesi vaikutuksen</div>
+
+<main>
+  <section id="Koti">
+    <h2>Tietoa minusta</h2>
+    <p>Tässä on nettisivun pääsivu, ja missä on nettisivun perusasiat.</p>
+  </section>
+
+  <section id="Tietoa">
+    <h2>Palveluni</h2>
+    <p>Olen Lauri, ja voin opettaa monesta eri asioista, kuten kokkaamaan, pelaamaan Rocket Leagueta ja opettamaan ajamaan autoa, jos siihen on tarvetta.</p>
+  </section>
+
+  <section id="Yhteystiedot">
+    <h2>Yhteystiedot</h2>
+    <p>Saat minuun yhteyttä lähettämällä viestin omaan sähköpostiosoitteeseen tai puhelinnumeron kautta. <br> Sähköposti: lauri.halttunen@student.laurea.fi. <br> Puhelinnumero: 045 123 456 78</p>
+  </section>
+
+  <section id="Nettisivun-historia">
+    <h2>Yhteystiedot</h2>
+    <p>Tämä nettisivu luotiin 24.11.2026, juuri tasan kuukauden ennen kuin vuoden 2026 jouluaattoa, ja sen perustaja on opetteleva koodari.</p>
+  </section>
+</main>
+</body>
+</html>
