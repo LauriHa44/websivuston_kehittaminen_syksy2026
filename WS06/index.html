@@ -1,0 +1,71 @@
+=<!DOCTYPE html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 col-12">Ensimmäinen kolumni</div>
+        <div class="col-md-4 col-12">Toinen kolumni</div>
+        <div class="col-md-4 col-12">Kolmas kolumni</div>
+      </div>
+    </div>
+  <button class="btn btn-primary">Normaali sininen</button>
+  <button class="btn btn-secondary">Normaali harmaa 2</button>
+  <button class="btn btn-success">Normaali vihreä</button>
+  <button type="button" class="btn btn-primary btn-lg">Suuri nappi</button>
+  <button type="button" class="btn btn-primary btn-sm">Pieni nappi</button>
+  <div class="d-grid gap-2 d-md-block">
+  <button class="btn btn-primary" type="button">Laatikkonappi</button>
+</div>
+</body>
+    </head>
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Bootstrap kokeilu ja sitä käyttäminen</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Koti</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Tietoa nettisivusta</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Yhteystiedot</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+<body>
+  <h1>Tämä on Laurin nettisivu</h1>
+  <div class="card" style="width: 18rem;">
+    <img src="./images/shogun-forest-6790124_1920.jpg" class="card-img-top" alt="Kuva metsästä">
+    <div class="card-body">
+      <h5 class="card-title">Kuva metsäisestä luonnosta, tuodakseen inspiraatiota muille.</h5>
+      <p class="card-text">Oliko kuva mieluisa? Kerro siitä meille yhteystietoihin.</p>
+      <a href="#" class="btn btn-primary">Klikkaa ☰, ja sieltä valitse Yhteystiedot</a>
+    </div>
+  </div>
+
+  <div class="alert alert-warning" role="alert">
+    Tässä on varoituslaatikko, joka on tarkoitettu varoittamaan lukijaa metsän vaaroista.
+  </div>
+
+  <div class="alert alert-success" role="alert">
+    Tämä kertoo, että varoitus on onnistunut.
+  </div>
+
+  <div class="alert alert-danger" role="alert">
+    Tämä kertoo, että varoitus on vakavampi kuin ensimmäinen varoitus.
+  </div>
+
+  <div class="alert alert-info" role="alert">
+    Tämä kertoo, että varoitus sisältää lisätietoa.
+  </div>
+
+  <div class="alert alert-light" role="alert">
+    Tämä kertoo, että varoitus ei ole vakava, mutta se on silti varoitus.
+  </div>
+</html>

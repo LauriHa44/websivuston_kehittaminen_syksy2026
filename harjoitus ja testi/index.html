@@ -1,43 +1,57 @@
-<!DOCTYPE html>
+=<!DOCTYPE html>
 <html lang="fi">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Responsive Design</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="responsive-container">
-      <div class="column">Ensimmäinen sarakkeen sisältö</div>
-      <div class="column">Toisen sarakkeen sisältö</div>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 col-12">Ensimmäinen kolumni</div>
+        <div class="col-md-4 col-12">Toinen kolumni</div>
+        <div class="col-md-4 col-12">Kolmas kolumni</div>
+      </div>
     </div>
-
-    <button class="menu-toggle" aria-expanded="false" aria-controls="nav-list">
-        ☰ Menu
-    </button>
-
-    <nav>
-      <ul class="nav-list" id="nav-list">
-       <li><a href="#home">Koti</a></li>
-      <li><a href="#tietoa">Palvelut</a></li>
-      <li><a href="#contact">Yhteystiedot</a></li>
-        <li><a href="#Nettisivun-historia">Historia</a></li>
-      </ul>
+  <button class="btn btn-primary">Normaali sininen</button>
+  <button class="btn btn-secondary">Normaali harmaa 2</button>
+  <button class="btn btn-success">Normaali vihreä</button>
+  <button type="button" class="btn btn-primary btn-lg">Suuri nappi</button>
+  <button type="button" class="btn btn-primary btn-sm">Pieni nappi</button>
+  <div class="d-grid gap-2 d-md-block">
+  <button class="btn btn-primary" type="button">Laatikkonappi</button>
+</div>
+</body>
+    </head>
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Bootstrap kokeilu ja sitä käyttäminen</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Koti</a></li>
+            <li class="nav-item"><a class="nav-link" href="#Tietoa">Tietoa nettisivusta</a></li>
+            <li class="nav-item"><a class="nav-link" href="#Yhteystiedot">Yhteystiedot</a></li>
+          </ul>
+        </div>
+      </div>
     </nav>
-
-    <img src="./images/shogun-forest-6790124_1920.jpg" alt="Kuva metsästä" class="responsive image" width="450">
-
-  <div class="media-query-box">Muuta ikkunan kokoa nähdäksesi vaikutuksen</div>
-
-<main>
-  <section id="Koti">
-    <h2>Tietoa minusta</h2>
-    <p>Tässä on nettisivun pääsivu, ja missä on nettisivun perusasiat.</p>
-  </section>
+<body>
+  <h1>Tämä on Laurin nettisivu</h1>
+  <div class="card" style="width: 18rem;">
+    <img src="./images/shogun-forest-6790124_1920.jpg" class="card-img-top" alt="Kuva metsästä">
+    <div class="card-body">
+      <h5 class="card-title">Kuva metsäisestä luonnosta, tuodakseen inspiraatiota muille.</h5>
+      <p class="card-text">Oliko kuva mieluisa? Kerro siitä meille yhteystietoihin.</p>
+      <a href="#" class="btn btn-primary">Klikkaa ☰, ja sieltä valitse Yhteystiedot</a>
+    </div>
+  </div>
 
   <section id="Tietoa">
     <h2>Palveluni</h2>
-    <p>Olen Lauri, ja voin opettaa monesta eri asioista, kuten kokkaamaan, pelaamaan Rocket Leagueta ja opettamaan ajamaan autoa, jos siihen on tarvetta.</p>
+    <p>Tämän nettisivun on perustanut Lauri Halttunen. Käytin tässä nettisivulla Bootstrappia, jonka takia tämä nettisivu näyttää siltä kuin sen pitäisi.</p>
   </section>
 
   <section id="Yhteystiedot">
@@ -45,12 +59,7 @@
     <p>Saat minuun yhteyttä lähettämällä viestin omaan sähköpostiosoitteeseen tai puhelinnumeron kautta. <br> Sähköposti: lauri.halttunen@student.laurea.fi. <br> Puhelinnumero: 045 123 456 78</p>
   </section>
 
-  <section id="Nettisivun-historia">
-    <h2>Yhteystiedot</h2>
-    <p>Tämä nettisivu luotiin 24.11.2026, juuri tasan kuukauden ennen kuin vuoden 2026 jouluaattoa, ja sen perustaja on opetteleva koodari.</p>
-  </section>
-</main>
-
-</body>
+  <div class="alert alert-warning" role="alert">
+    Tässä on varoituslaatikko, joka on tarkoitettu varoittamaan lukijaa metsän vaaroista.
+  </div>
 </html>
-
