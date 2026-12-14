@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kesätyöpaikka – Konemagia ja gurut Oy</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html">Konemagia ja gurut Oy</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Takaisin kotisivulle</a></li>
+          </ul>
+        </div>
+        </div>
+    </nav>
+<main class="text-center">
+ <h1>Kesätyöpaikka</h1>
+    <br>
+    <h2>Kiinnostiko kesätyöpaikka? Tulit oikeaan paikkaan!</h2>
+    <p class="mx-auto">
+    Täällä Konemagia ja gurut OY:ssä, tarjoamme kesätypaikkamahdollisuuden, missä pystyt olemaan työharjoittelussa kaksi viikkoa.
+    Sen kahden viikon aikana koet tietokoneen rakentamista ja purkua, laitteiden testaamista ja asiakaspalvelua. Jos et halua tehdä näitä kaikkia tehtäviä tai haluat lisää, niin lisää se sinun CV:hen, ja me voimme puhua siitä enemmän, jos kutsumme teidät haastatteluun.<br>
+    Meillä on matala kynnys! Vaadimme vain, että olet suorittanut alakoulun ja yläkoulun, ja sinulla on meneillä IT-tukihenkilön opinnot.</p>
+    <h2>Tervetuloa oppimaan ja tekemään työpaikallamme!</h2>
+    <div id="jobSlideshow" class="carousel slide job-carousel" role="region" aria-label="Kuvia tietokoneiden parissa työskentelystä">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#jobSlideshow" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Ensimmäinen kuva"></button>
+            <button type="button" data-bs-target="#jobSlideshow" data-bs-slide-to="1" aria-label="Toinen kuva"></button>
+            <button type="button" data-bs-target="#jobSlideshow" data-bs-slide-to="2" aria-label="Kolmas kuva"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/jarmoluk-service-428540_1920.jpg" class="d-block w-100" alt="Tietokone1">
+            </div>
+            <div class="carousel-item">
+                <img src="images/jeshoots-com-pc-5737958_1920.jpg" class="d-block w-100" alt="Tietokone2" loading="lazy">
+            </div>
+            <div class="carousel-item">
+                <img src="images/timrael-gaming-computer-6903836_1920.jpg" class="d-block w-100" alt="Tietokone3" loading="lazy">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#jobSlideshow" data-bs-slide="prev" aria-label="Edellinen kuva">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#jobSlideshow" data-bs-slide="next" aria-label="Seuraava kuva">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+    </div>
+    <br>
+    <!--Alla oleva koodi on otettu nettisivustolta https://getbootstrap.com/docs/3.4/css/.-->
+<form>
+  <div class="form-group">
+    <label for="exampleInputEmail1">Sähköpostisi</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" placeholder="Sähköposti">
+  </div>
+  <div class="form-group">
+    <label for="exampleInputPassword1">Täysi nimi</label>
+    <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Nimi">
+  </div>
+  <div class="form-group">
+    <label for="exampleInputFile">Tähän voit laittaa CV:n.</label>
+    <input type="file" id="exampleInputFile">
+    <p class="help-block">Varmista, että CV:si on PDF-muodossa!</p>
+  </div>
+  <div class="checkbox">
+    <label>
+      <input type="checkbox"> Hyväksyn, että sähköpostiini voi lähettää mainoksia ja uutisia meidän yhtiöltämme.
+    </label>
+  </div>
+  <button type="submit" class="btn bg-white text-dark border">Lähetä hakemus</button>
+</form>
+
+<br>
+</main>
+<footer>
+    <p>© 2026 Konemagia ja Gurut Oy</p>
+</footer>
+
+</body>
+</html>
